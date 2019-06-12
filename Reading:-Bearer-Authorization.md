@@ -10,3 +10,7 @@ JSON Web Tokens work?
         * Can use a public/private key paid
         * Parsers are common
         * Used at Internet scale
+  * Steps for how a JWT token is obtained and used
+       *  The client requests authorization
+       *  When authorization is granted, it provides the user with an access token
+       *  The application uses that token so the user can access protected routes  
