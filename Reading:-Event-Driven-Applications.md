@@ -2,7 +2,7 @@ Node.js event emitter explained
 
 * Certain type of objects called emitters periodically emit events that cause listener objects  to be called.
 
-* All objects that emit events are members of EventEmitter class. These ojects ecpose an eventEmitter.on() function that allows one or more functions to be attached to named events emeitted by the object.
+* All objects that emit events are members of EventEmitter class. These objects expose an eventEmitter.on() function that allows one or more functions to be attached to named events emitted by the object.
 
 * By default, all listerners attached to a particular event object are called the EventListener object synchronously in the order in which they are registered or attached to the event object.
 
