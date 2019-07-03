@@ -14,7 +14,7 @@ Understanding React 'setState'
 Function vs Class-Components in React
 * Lifecycle Hooks
   * Easier to setState()
-  * Ned to utilize class components
+  * Need to utilize class components
 *Why functional?
   * Easier to read and test
   * Use less code
@@ -26,7 +26,7 @@ Handling Events
 * React events are named using camelCase
 * JSX passes a function as the event rather than a string
 * Must use e.preventDefault()
-* Do not need yo call addEventListener to add listeners to a DOM element after it is created
+* Do not need to call addEventListener to add listeners to a DOM element after it is created
 
 Forms
 * Forms keep some internal state
