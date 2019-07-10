@@ -6,7 +6,19 @@ Async Actions
      * An action informing the reducers that the request began
      * An action informing the reducers that the request finished successfully
      * An action informing the reducers that the request failed 
-     * Can use dedicated status fields or separate them by types
+     * Can use dedicated status fields
+```
+{ type: 'FETCH_POSTS' }
+{ type: 'FETCH_POSTS', status: 'error', error: 'Oops' }
+{ type: 'FETCH_POSTS', status: 'success', response: { ... } }
+```
+
+   or separate them by types
+```
+{ type: 'FETCH_POSTS_REQUEST' }
+{ type: 'FETCH_POSTS_FAILURE', error: 'Oops' }
+{ type: 'FETCH_POSTS_SUCCESS', response: { ... } }
+```
 
 Redux Thunk
 * Is a middleware that lets you call action creators that return functions rather than an action object
