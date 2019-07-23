@@ -29,7 +29,7 @@ React Native Deployments
 		* Allows to automate the build and deployment process of the native app
 
 
-Platform Specific Code
+* Platform Specific Code
     * Platform.OS will be ios when running on iOS and android when running on Android
     * Platform.select an object, where the keys are either ios or android
     * Platform.Version can detect on Android phones which version is being used
